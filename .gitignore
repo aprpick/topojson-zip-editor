@@ -1,0 +1,12 @@
+﻿# Virtual environment
+topojson_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code artifact
+tempCodeRunnerFile.py
+
+# Map data
+*.json
